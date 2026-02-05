@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlphaCoders - Hackathon Team Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full navbar-container z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold text-blue-600" style="font-family: 'Poppins', sans-serif;">AlphaCoders</div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-10">
+                    <a href="#hero" class="navbar-link text-gray-700">Home</a>
+                    <a href="#about" class="navbar-link text-gray-700">About</a>
+                    <a href="#team" class="navbar-link text-gray-700">Team</a>
+                    <a href="#skills" class="navbar-link text-gray-700">Expertise</a>
+                    <a href="#projects" class="navbar-link text-gray-700">Projects</a>
+                    <a href="#contact" class="navbar-link text-gray-700">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-blue-600 transition-colors">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="mobile-menu md:hidden bg-white/95 backdrop-blur-md border-t border-gray-200">
+                <div class="px-4 py-6 space-y-4">
+                    <a href="#hero" class="navbar-link block text-gray-700 py-2">Home</a>
+                    <a href="#about" class="navbar-link block text-gray-700 py-2">About</a>
+                    <a href="#team" class="navbar-link block text-gray-700 py-2">Team</a>
+                    <a href="#skills" class="navbar-link block text-gray-700 py-2">Expertise</a>
+                    <a href="#projects" class="navbar-link block text-gray-700 py-2">Projects</a>
+                    <a href="#contact" class="navbar-link block text-gray-700 py-2">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-gradient min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="float absolute top-20 left-20 w-20 h-20 bg-blue-200 rounded-full opacity-20"></div>
+            <div class="float absolute top-40 right-32 w-16 h-16 bg-blue-300 rounded-full opacity-30" style="animation-delay: 2s;"></div>
+            <div class="float absolute bottom-32 left-40 w-24 h-24 bg-blue-100 rounded-full opacity-25" style="animation-delay: 4s;"></div>
+        </div>
+        <div class="text-center text-white relative z-10 px-4">
+            <h1 class="text-6xl md:text-8xl font-bold mb-6 fade-in">AlphaCoders</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">
+                <span class="typing">Building AI-powered solutions for real-world problems</span>
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#team" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    Meet the Team
+                </a>
+                <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition-all duration-300 transform hover:scale-105">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800 slide-up">About Us</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="premium-card p-8 rounded-3xl card-lift slide-up">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-eye text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-800">Our Vision</h3>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        To bridge the gap between cutting-edge technology and real-world problem-solving through innovative AI and data-driven solutions that create meaningful impact.
+                    </p>
+                </div>
+                
+                <div class="premium-card p-8 rounded-3xl card-lift slide-up" style="animation-delay: 0.2s;">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-cogs text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-800">What We Do</h3>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        We specialize in developing AI-powered applications, web solutions, data analytics tools, and forensic technology systems for hackathons and real-world challenges.
+                    </p>
+                </div>
+                
+                <div class="premium-card p-8 rounded-3xl card-lift slide-up" style="animation-delay: 0.4s;">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-lightbulb text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-800">Our Approach</h3>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        Combining technical expertise with creative problem-solving, we follow agile methodologies to deliver scalable, user-centric solutions within tight deadlines.
+                    </p>
+                </div>
+                
+                <div class="premium-card p-8 rounded-3xl card-lift slide-up" style="animation-delay: 0.6s;">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-rocket text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-800">Future Goals</h3>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        To expand our impact by participating in global hackathons, collaborating with industry partners, and developing open-source tools for the developer community.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800 slide-up">Our Team</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Team member cards will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Expertise -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800 slide-up" style="font-family: 'Poppins', sans-serif;">Technical Expertise</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Skills categories will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800 slide-up">Our Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project cards will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 contact-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800 slide-up">Get In Touch</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="premium-card p-8 rounded-3xl card-lift slide-up">
+                    <h3 class="text-2xl font-semibold mb-6 text-gray-800">Send us a Message</h3>
+                    <form class="space-y-6">
+                        <div class="relative">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-200 rounded-xl input-focus bg-white/50" placeholder="Enter your full name">
+                        </div>
+                        <div class="relative">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-200 rounded-xl input-focus bg-white/50" placeholder="Enter your email address">
+                        </div>
+                        <div class="relative">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-200 rounded-xl input-focus bg-white/50" placeholder="What's this about?">
+                        </div>
+                        <div class="relative">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="5" class="w-full px-4 py-3 border border-gray-200 rounded-xl input-focus bg-white/50 resize-none" placeholder="Tell us more..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-blue-600 text-white py-4 rounded-xl font-semibold btn-glow shadow-lg">
+                            Send Message
+                        </button>
+                        <div id="success-message" class="hidden mt-4 p-4 bg-green-50 border border-green-200 rounded-xl text-green-800 text-center">
+                            <i class="fas fa-check-circle mr-2"></i>
+                            Message sent successfully! We'll get back to you soon.
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="space-y-6">
+                    <div class="premium-card p-8 rounded-3xl card-lift slide-up">
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-center p-4 rounded-xl bg-blue-50/50 hover:bg-blue-50 transition-colors">
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fas fa-envelope text-blue-600 text-lg"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Email</p>
+                                    <p class="text-gray-800 font-medium">teamalphacoders.ai@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-4 rounded-xl bg-blue-50/50 hover:bg-blue-50 transition-colors">
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fas fa-phone text-blue-600 text-lg"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Phone</p>
+                                    <p class="text-gray-800 font-medium">+91 9579854654</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-4 rounded-xl bg-blue-50/50 hover:bg-blue-50 transition-colors">
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fas fa-map-marker-alt text-blue-600 text-lg"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Location</p>
+                                    <p class="text-gray-800 font-medium">Satara</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Support Card -->
+                    <div class="premium-card p-6 rounded-3xl card-lift slide-up">
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-clock text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Quick Support</h4>
+                                <p class="text-sm text-gray-600">We usually respond within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-600">&copy; 2026 Team AlphaCoders. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
